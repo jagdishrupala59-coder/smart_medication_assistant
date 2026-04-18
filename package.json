@@ -1,0 +1,29 @@
+{
+  "name": "smart-medication-assistant",
+  "version": "1.0.0",
+  "description": "Full-stack Smart Medication Assistant with Node.js, MySQL, and a modern responsive UI.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [
+    "healthcare",
+    "medication",
+    "reminders",
+    "openai",
+    "mysql",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-session": "^1.18.0",
+    "mysql2": "^3.11.0",
+    "node-fetch": "^2.7.0"
+  }
+}
